@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import { RouterView } from 'vue-router'
+import DashboardLayout from './layouts/DashboardLayout.vue';
 </script>
 
 <template>
-  <header>
 
-  </header>
+  <DashboardLayout>
+    <router-view />
+  </DashboardLayout>
 
-  <RouterView />
 </template>
 
 <style scoped></style>
