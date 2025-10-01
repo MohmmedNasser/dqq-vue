@@ -29,7 +29,7 @@ const data = {
       items: [
         {
           title: "Warehouse",
-          url: "#",
+          url: "/",
         },
         {
           title: "Warehouse Transfers ",
